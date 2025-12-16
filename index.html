@@ -1,33 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Ashin62 Lab</title>
-  <style>
-    body{max-width:860px;margin:60px auto;padding:0 18px;font-family:system-ui,Arial}
-    h1{margin:0 0 8px}
-    .muted{color:#666}
-    a{color:#0b57d0}
-    .card{border:1px solid #eee;border-radius:12px;padding:16px;margin:14px 0}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - Ashin62 课题组</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <h1>Ashin62</h1>
-  <p class="muted">Biomedical Sciences • Oncology • Biomarkers • Bioinformatics</p>
 
-  <div class="card">
-    <h2>Research</h2>
-    <ul>
-      <li>Tumor microenvironment (cold → hot transformation)</li>
-      <li>HCC multi-omics biomarkers (bulk / scRNA-seq / spatial)</li>
-      <li>Clinical lab diagnostics & translational research</li>
-    </ul>
-  </div>
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Ashin62 Lab</a>
+            <div class="menu-toggle">☰</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="members.html">成员介绍</a></li>
+                    <li><a href="publications.html">工作成果</a></li>
+                    <li><a href="news.html">新闻动态</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <div class="card">
-    <h2>Contact</h2>
-    <p>Email: 175047646@qq.com</p>
-  </div>
+    <!-- Main Content -->
+    <main class="container">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>生物医学与生物信息学课题组</h1>
+            <p>Biomedical Sciences • Oncology • Biomarkers • Bioinformatics</p>
+        </section>
+
+        <!-- Intro / Research Focus -->
+        <section class="mb-5">
+            <h2 class="section-title">课题组简介</h2>
+            <p style="margin-bottom: 20px;">
+                我们致力于结合生物信息学与实验生物学手段，探索肿瘤微环境与标志物。主要研究方向包括：
+            </p>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-content">
+                        <h3 class="card-title">肿瘤微环境</h3>
+                        <p>探索冷热肿瘤转化机制 (Tumor Microenvironment Transformation)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3 class="card-title">多组学标志物</h3>
+                        <p>HCC多组学标志物挖掘 (Bulk / scRNA-seq / Spatial Transcriptomics)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3 class="card-title">转化医学</h3>
+                        <p>临床检验诊断与转化研究 (Clinical Lab Diagnostics & Translational Research)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent News Preview -->
+        <section style="margin-top: 50px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--secondary-color); margin-bottom: 30px; padding-bottom: 10px;">
+                <h2 style="margin:0; font-size: 2rem; color: var(--primary-color); border: none;">近期进展</h2>
+                <a href="news.html" style="font-size: 0.9rem;">查看更多 &rarr;</a>
+            </div>
+            
+            <div class="news-list">
+                <article class="news-item">
+                    <span class="news-date">2023-12-01</span>
+                    <a href="#" class="news-title">课题组关于HCC多组学研究成果发表于 [期刊名称]</a>
+                    <p>我们利用空间转录组技术揭示了肝癌免疫微环境的新特征...</p>
+                </article>
+                <article class="news-item">
+                    <span class="news-date">2023-10-15</span>
+                    <a href="#" class="news-title">欢迎新进研究生加入课题组</a>
+                    <p>热烈欢迎2023级研究生加入Ashin62实验室大家庭。</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <h3>Ashin62 Lab</h3>
+                <p>专注于肿瘤生物学与生物信息学交叉研究</p>
+            </div>
+            <div>
+                <h3>联系方式</h3>
+                <p>Email: 175047646@qq.com</p>
+            </div>
+        </div>
+        <div class="container" style="margin-top: 20px; font-size: 0.8rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            &copy; 2023-2024 Ashin62 Lab. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
